@@ -32,6 +32,17 @@ This repo also acts as a **mirror of the raw `oui.txt`**. The IEEE host sits beh
 - Raw `oui.txt` (gzip): `https://raw.githubusercontent.com/leon2035/ouidb-json/master/oui.txt.gz`
 - Raw `oui.txt` (bzip2): `https://raw.githubusercontent.com/leon2035/ouidb-json/master/oui.txt.bz2`
 
+### jsDelivr CDN URLs
+
+- JSON: `https://cdn.jsdelivr.net/gh/leon2035/ouidb-json@master/ouidb.json`
+- JSON (gzip): `https://cdn.jsdelivr.net/gh/leon2035/ouidb-json@master/ouidb.json.gz`
+- JSON (bzip2): `https://cdn.jsdelivr.net/gh/leon2035/ouidb-json@master/ouidb.json.bz2`
+- Raw `oui.txt`: `https://cdn.jsdelivr.net/gh/leon2035/ouidb-json@master/oui.txt`
+- Raw `oui.txt` (gzip): `https://cdn.jsdelivr.net/gh/leon2035/ouidb-json@master/oui.txt.gz`
+- Raw `oui.txt` (bzip2): `https://cdn.jsdelivr.net/gh/leon2035/ouidb-json@master/oui.txt.bz2`
+
+jsDelivr caches branch URLs (`@master`) for up to 12 hours, so the CDN may lag behind the latest commit. To pin a specific version, replace `@master` with a commit hash (e.g. `@b57a48f`).
+
 ## JSON format
 ```
 [
