@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/jfisbein/ouidb-json/ouidb.schema.json",
+  "$id": "https://github.com/leon2035/ouidb-json/ouidb.schema.json",
   "title": "OUI Database",
   "description": "Database of Organizationally Unique Identifiers (OUI) assigned to network device manufacturers",
   "type": "array",
