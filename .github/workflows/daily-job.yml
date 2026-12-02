@@ -17,6 +17,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # always use the branch tip, not the SHA the run was created with
+          # (re-runs would otherwise check out a stale commit and fail to push)
+          ref: ${{ github.ref_name }}
 
       - name: Download oui.txt and generate ouidb.json
         run: python3 scripts/update_ouidb.py
@@ -35,4 +39,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add ouidb.json oui.txt ouidb.json.gz ouidb.json.bz2 oui.txt.gz oui.txt.bz2
           git commit -m "Updated OUIDB json and oui.txt files"
+          # in case something was pushed while this job was running
+          git pull --rebase
           git push
