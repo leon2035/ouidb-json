@@ -152198,6 +152198,17 @@
     }
   },
   {
+    "prefix": "08A7E9",
+    "organization": {
+      "name": "Cisco Systems Inc",
+      "address": {
+        "line1": "80 West Tasman Drive",
+        "line2": "San Jose CA 94568",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "08A842",
     "organization": {
       "name": "Huawei Device Ltd",
@@ -184665,6 +184676,17 @@
     }
   },
   {
+    "prefix": "248910",
+    "organization": {
+      "name": "Tecno Mobile Limited",
+      "address": {
+        "line1": "Rooms 05-15, 13A/F., South Tower, World Finance Centre, Harbour City, 17 Canton Road, Tsim Sha Tsui, Kowloon, Hong Kong",
+        "line2": "Hong Kong Hong Kong 999077",
+        "countryCode": "HK"
+      }
+    }
+  },
+  {
     "prefix": "248A07",
     "organization": {
       "name": "Mellanox Technologies Inc",
@@ -185955,6 +185977,17 @@
         "line1": "360 Mt Kemble Ave",
         "line2": "Morristown NJ 07960",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "24D976",
+    "organization": {
+      "name": "Routerboard.com",
+      "address": {
+        "line1": "Mikrotikls Sia",
+        "line2": "Riga Riga Lv1009",
+        "countryCode": "LV"
       }
     }
   },
@@ -210642,6 +210675,17 @@
     }
   },
   {
+    "prefix": "38EEC4",
+    "organization": {
+      "name": "Google Inc",
+      "address": {
+        "line1": "1600 Amphitheatre Parkway",
+        "line2": "Mountain View 94043",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "38EFE3",
     "organization": {
       "name": "Ingenico Terminals SAS",
@@ -222483,6 +222527,17 @@
     }
   },
   {
+    "prefix": "4458E4",
+    "organization": {
+      "name": "Motorola Mobility Llc, a Lenovo Company",
+      "address": {
+        "line1": "222 West Merchandise Mart Plaza",
+        "line2": "Chicago IL 60654",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "445925",
     "organization": {
       "name": "Square Inc",
@@ -227926,6 +227981,17 @@
       "address": {
         "line1": "Block A, Lianfeng Creative Park, #2 Jisheng Rd., Nansha District",
         "line2": "Guangzhou Guangdong 511455",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "487E6A",
+    "organization": {
+      "name": "Chipsea Technologies (shenzhen) Corp",
+      "address": {
+        "line1": "3 / F, Block A, Building 2, Shenzhen Bay Innovation Technology Center, No.3156 Keyuan South Road, Yuehai Street, Nanshan District, Shenzhen",
+        "line2": "Shenzhen Guangdong 518000",
         "countryCode": "CN"
       }
     }
@@ -267965,6 +268031,17 @@
       "address": {
         "line1": "1 Infinite Loop",
         "line2": "Cupertino CA 95014",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "68F017",
+    "organization": {
+      "name": "Google Inc",
+      "address": {
+        "line1": "1600 Amphitheatre Parkway",
+        "line2": "Mountain View 94043",
         "countryCode": "US"
       }
     }
@@ -315736,6 +315813,17 @@
     }
   },
   {
+    "prefix": "90972E",
+    "organization": {
+      "name": "Cisco Systems Inc",
+      "address": {
+        "line1": "80 West Tasman Drive",
+        "line2": "San Jose CA 94568",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "9097D5",
     "organization": {
       "name": "Espressif Inc",
@@ -326187,6 +326275,17 @@
         "line1": "No.26 Fengwan Road, Cicheng Town, Jiangbei District, Ningbo, China",
         "line2": "Ningbo 315029",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "98C400",
+    "organization": {
+      "name": "Cisco Systems Inc",
+      "address": {
+        "line1": "80 West Tasman Drive",
+        "line2": "San Jose CA 94568",
+        "countryCode": "US"
       }
     }
   },
@@ -345549,6 +345648,17 @@
         "line1": "Rennweg 97-99",
         "line2": "Vienna 1030",
         "countryCode": "AT"
+      }
+    }
+  },
+  {
+    "prefix": "A8D88D",
+    "organization": {
+      "name": "Motorola Mobility Llc, a Lenovo Company",
+      "address": {
+        "line1": "222 West Merchandise Mart Plaza",
+        "line2": "Chicago IL 60654",
+        "countryCode": "US"
       }
     }
   },
@@ -373343,6 +373453,17 @@
     }
   },
   {
+    "prefix": "C0BAED",
+    "organization": {
+      "name": "Baovix Technology Ltd",
+      "address": {
+        "line1": "No.1, 1st Floor, Building 3, No.62 Donggang 3rd Road",
+        "line2": "Quzhou Zhejiang 324000",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "C0BC9A",
     "organization": {
       "name": "Huawei Technologies Ltd",
@@ -394452,6 +394573,17 @@
     }
   },
   {
+    "prefix": "D433C4",
+    "organization": {
+      "name": "Earda Technologies Ltd",
+      "address": {
+        "line1": "Block A, Lianfeng Creative Park, #2 Jisheng Rd., Nansha District",
+        "line2": "Guangzhou Guangdong 511455",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "D4351D",
     "organization": {
       "name": "Vantiva Technologies Belgium",
@@ -409175,6 +409307,17 @@
         "line1": "12/F., Zte R&d Building, Kejinan Road, Shenzhen, P.R.China",
         "line2": "Shenzhen Guangdong 518057",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "E038B0",
+    "organization": {
+      "name": "Cisco Systems Inc",
+      "address": {
+        "line1": "80 West Tasman Drive",
+        "line2": "San Jose CA 94568",
+        "countryCode": "US"
       }
     }
   },
@@ -436029,6 +436172,17 @@
       "address": {
         "line1": "No.2 of Xincheng Road, Songshan Lake Zone",
         "line2": "Dongguan Guangdong 523808",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "F807AF",
+    "organization": {
+      "name": "Nanjing Qinheng Microelectronics Ltd",
+      "address": {
+        "line1": "No.18, Ningshuang Road",
+        "line2": "Nanjing Jiangsu 210012",
         "countryCode": "CN"
       }
     }
