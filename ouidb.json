@@ -144050,6 +144050,17 @@
     }
   },
   {
+    "prefix": "044BC5",
+    "organization": {
+      "name": "Welink Robotics Technology (shenzhen) Ltd",
+      "address": {
+        "line1": "Room 1507, Bay Area Industrial Investment Building, No. 2100, Haixiu Road, Haibin Community, Xin'an Subdistrict",
+        "line2": "Bao'an District Shenzhen City 518000",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "044BED",
     "organization": {
       "name": "Apple",
@@ -169068,6 +169079,17 @@
     }
   },
   {
+    "prefix": "183690",
+    "organization": {
+      "name": "Shanghai Panelmate Electronics Ltd",
+      "address": {
+        "line1": "Building 18th, No.177 Fulian 2nd Road, Baoshan District, Shanghai, 201906",
+        "line2": "Shanghai Shanghai 201906",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "1836FC",
     "organization": {
       "name": "Elecsys International Corporation",
@@ -188151,6 +188173,17 @@
         "line1": "No.2 of Xincheng Road, Songshan Lake Zone",
         "line2": "Dongguan Guangdong 523808",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "284747",
+    "organization": {
+      "name": "GSD Viet NAM Technology Company Limited",
+      "address": {
+        "line1": "Part OF Factory 2, Lot C2.10, D1 Street, Dong AN 2 Industrial Park, Binhduong Ward",
+        "line2": "HO Chi Minh City HO Chi Minh 820000",
+        "countryCode": "VN"
       }
     }
   },
@@ -215720,6 +215753,17 @@
     }
   },
   {
+    "prefix": "3CEF59",
+    "organization": {
+      "name": "Beijing Xiaomi Mobile Software Ltd",
+      "address": {
+        "line1": "The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District",
+        "line2": "Beijing Beijing 100085",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "3CEF8C",
     "organization": {
       "name": "Zhejiang Dahua Technology Ltd",
@@ -238507,6 +238551,17 @@
         "line1": "No.2 of Xincheng Road, Songshan Lake Zone",
         "line2": "Dongguan Guangdong 523808",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "50A3D5",
+    "organization": {
+      "name": "Microchip Technology Inc",
+      "address": {
+        "line1": "2355 W. Chandler Blvd.",
+        "line2": "Chandler AZ 85224",
+        "countryCode": "US"
       }
     }
   },
@@ -262179,6 +262234,17 @@
     }
   },
   {
+    "prefix": "64B640",
+    "organization": {
+      "name": "Bouffalo Lab (nanjing) Ltd",
+      "address": {
+        "line1": "5f, Gongxiang Space, No.100 Tuanjie Road, Nanjing, China",
+        "line2": "Nanjing Jiangsu 211800",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "64B64A",
     "organization": {
       "name": "Vivotech Inc",
@@ -269814,6 +269880,17 @@
         "line1": "6/F, New Century Hotel Office Tower",
         "line2": "Bei Jing 100044",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "6C4A68",
+    "organization": {
+      "name": "SKY UK Limited",
+      "address": {
+        "line1": "Grant Way",
+        "line2": "Isleworth Middlesex Tw7 5qd",
+        "countryCode": "GB"
       }
     }
   },
@@ -308437,6 +308514,17 @@
     }
   },
   {
+    "prefix": "8C1A47",
+    "organization": {
+      "name": "Liteon Technology Corporation",
+      "address": {
+        "line1": "4f, 90, Chien 1 Road",
+        "line2": "New Taipei City Taiwan 23585",
+        "countryCode": "TW"
+      }
+    }
+  },
+  {
     "prefix": "8C1A50",
     "organization": {
       "name": "China Mobile Group Device Ltd",
@@ -316073,6 +316161,17 @@
         "line1": "1 Infinite Loop",
         "line2": "Cupertino CA 95014",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "90A25D",
+    "organization": {
+      "name": "Shenzhen Hailingwei Electronics Ltd",
+      "address": {
+        "line1": "Building 9, Longwangmiao Industrial Zone, Baishixia Community, Fuyong Sub-district, Bao'an District, Shenzhen City",
+        "line2": "Shenzhen Guangdong 518100",
+        "countryCode": "CN"
       }
     }
   },
@@ -348573,6 +348672,17 @@
         "line1": "2F., Daehwa B/D",
         "line2": "Seoul 135090",
         "countryCode": "KR"
+      }
+    }
+  },
+  {
+    "prefix": "AC6F73",
+    "organization": {
+      "name": "Beijing Xiaomi Mobile Software Ltd",
+      "address": {
+        "line1": "The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District",
+        "line2": "Beijing Beijing 100085",
+        "countryCode": "CN"
       }
     }
   },
@@ -401821,6 +401931,17 @@
         "line1": "No.2 of Xincheng Road, Songshan Lake Zone",
         "line2": "Dongguan Guangdong 523808",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "D89E81",
+    "organization": {
+      "name": "SKY UK Limited",
+      "address": {
+        "line1": "Grant Way",
+        "line2": "Isleworth Middlesex Tw7 5qd",
+        "countryCode": "GB"
       }
     }
   },
