@@ -262333,6 +262333,17 @@
     }
   },
   {
+    "prefix": "64BB8F",
+    "organization": {
+      "name": "Nuu Inc",
+      "address": {
+        "line1": "8101 Ridgepoint Dr., Suite 107",
+        "line2": "Irving TX 75063",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "64BC0C",
     "organization": {
       "name": "LG Electronics (mobile Communications)",
@@ -279921,6 +279932,17 @@
         "line1": "3566 N. 1st Street",
         "line2": "San Jose CA 95134",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "745F12",
+    "organization": {
+      "name": "Wuxi Funide Digital Ltd",
+      "address": {
+        "line1": "No.55 Youshen Road, Yunlin Street, Xishan District",
+        "line2": "Wuxi Jiangsu 214101",
+        "countryCode": "CN"
       }
     }
   },
@@ -355950,6 +355972,17 @@
     }
   },
   {
+    "prefix": "B0F3D3",
+    "organization": {
+      "name": "Sichuan Tianyi Comheart Telecom Ltd",
+      "address": {
+        "line1": "No.198, First Section, Snow Mountain Avenue, Jinyuan Town, Dayi County",
+        "line2": "Chengdu Sichuan 611330",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "B0F3E9",
     "organization": {
       "name": "Pateo Connect (xiamen) Ltd",
@@ -418367,6 +418400,17 @@
     }
   },
   {
+    "prefix": "E82FC6",
+    "organization": {
+      "name": "Sichuan Tianyi Comheart Telecom Ltd",
+      "address": {
+        "line1": "No.198, First Section, Snow Mountain Avenue, Jinyuan Town, Dayi County",
+        "line2": "Chengdu Sichuan 611330",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "E831CD",
     "organization": {
       "name": "Espressif Inc",
@@ -444434,6 +444478,17 @@
         "line1": "Jl. Taman Cibeunying No. 2",
         "line2": "Bandung Jawa Barat 40114",
         "countryCode": "ID"
+      }
+    }
+  },
+  {
+    "prefix": "FCA23A",
+    "organization": {
+      "name": "Unionman Technology Ltd",
+      "address": {
+        "line1": "No.5, Huitai Road, Huinan High-tech Park, Huiao Highway",
+        "line2": "Huizhou Guangdong 516025",
+        "countryCode": "CN"
       }
     }
   },
