@@ -5291,12 +5291,6 @@ FCA89B     (base 16)		Texas Instruments
 				Dallas  TX  75243
 				US
 
-CC-89-6C   (hex)		GN Hearing A/S
-CC896C     (base 16)		GN Hearing A/S
-				Lautrupbjerg 7
-				Ballerup    2750
-				DK
-
 A4-FF-95   (hex)		Nokia
 A4FF95     (base 16)		Nokia
 				600 March Road
@@ -40790,12 +40784,6 @@ FCB387     (base 16)		Leapmotor (Jinhua) New Energy Vehicle Parts Technology Co.
 				Dongguan  Guangdong  523860
 				CN
 
-A8-A9-13   (hex)		GN Hearing A/S
-A8A913     (base 16)		GN Hearing A/S
-				Lautrupbjerg 7
-				Ballerup    2750
-				DK
-
 BC-29-78   (hex)		Prama Hikvision India Private Limited
 BC2978     (base 16)		Prama Hikvision India Private Limited
 				Prama Hikvision India Pvt Ltd, Akurli Cross Road No 1, Kandivali East
@@ -45233,12 +45221,6 @@ B0D7DE     (base 16)		Hangzhou Linovision Co., Ltd.
 				Hangzhou  Zhejiang  310023
 				CN
 
-98-42-AB   (hex)		GN Hearing A/S
-9842AB     (base 16)		GN Hearing A/S
-				Lautrupbjerg 7
-				Ballerup    2750
-				DK
-
 5C-33-B1   (hex)		EM Microelectronic
 5C33B1     (base 16)		EM Microelectronic
 				Rue des Sors 3
@@ -49202,24 +49184,6 @@ C076B3     (base 16)		TP-Link Systems Inc.
 				Sunnyvale  CA  94089
 				US
 
-E8-A8-88   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
-E8A888     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
-				4F,Block A, Skyworth?Building,
-				Shenzhen  Guangdong  518057
-				CN
-
-DC-39-18   (hex)		IEEE Registration Authority
-DC3918     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
-
-78-33-51   (hex)		SICHUAN CHANGHONG ELECTRIC CO LTD
-783351     (base 16)		SICHUAN CHANGHONG ELECTRIC CO LTD
-				35,East Mianxing Road,high-tech park
-				Mianyang  SICHUAN  621000
-				CN
-
 84-DB-64   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 84DB64     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
@@ -49232,17 +49196,59 @@ DCE7FC     (base 16)		hanshow America Inc.
 				plano  TX  75024
 				US
 
+B8-CC-CC   (hex)		Shanghai Xinjingwei Intelligent Technology Co., Ltd.
+B8CCCC     (base 16)		Shanghai Xinjingwei Intelligent Technology Co., Ltd.
+				Building C, No. 888, Huanhu West 2nd Road, Lingang New Area, China (Shanghai) Free Trade Zone
+				Shanghai    201306
+				CN
+
+E8-A8-88   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+E8A888     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+				4F,Block A, Skyworth?Building,
+				Shenzhen  Guangdong  518057
+				CN
+
+78-33-51   (hex)		SICHUAN CHANGHONG ELECTRIC CO LTD
+783351     (base 16)		SICHUAN CHANGHONG ELECTRIC CO LTD
+				35,East Mianxing Road,high-tech park
+				Mianyang  SICHUAN  621000
+				CN
+
+CC-89-6C   (hex)		GN A/S
+CC896C     (base 16)		GN A/S
+				Lautrupbjerg 7
+				Ballerup    2750
+				DK
+
+A8-A9-13   (hex)		GN A/S
+A8A913     (base 16)		GN A/S
+				Lautrupbjerg 7
+				Ballerup    2750
+				DK
+
+98-42-AB   (hex)		GN A/S
+9842AB     (base 16)		GN A/S
+				Lautrupbjerg 7
+				Ballerup    2750
+				DK
+
+DC-39-18   (hex)		IEEE Registration Authority
+DC3918     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
 B8-2C-33   (hex)		SLLINK
 B82C33     (base 16)		SLLINK
 				12F,No287,Sec2,Kwang-Fu Rd
 				Hsin-Chu     300
 				TW
 
-B8-CC-CC   (hex)		Shanghai Xinjingwei Intelligent Technology Co., Ltd.
-B8CCCC     (base 16)		Shanghai Xinjingwei Intelligent Technology Co., Ltd.
-				Building C, No. 888, Huanhu West 2nd Road, Lingang New Area, China (Shanghai) Free Trade Zone
-				Shanghai    201306
-				CN
+58-6B-45   (hex)		Silicon Laboratories
+586B45     (base 16)		Silicon Laboratories
+				 400 West Cesar Chavez
+				Austin  TX  78701
+				US
 
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
@@ -97594,6 +97600,36 @@ E83269     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
 				Nanning  Guangxi  530007
 				CN
+
+78-73-6B   (hex)		NXP Semiconductors Taiwan Ltd.
+78736B     (base 16)		NXP Semiconductors Taiwan Ltd.
+				No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan
+				Nanzi Dist.  Kaohsiung  811643
+				TW
+
+0C-77-18   (hex)		AltoBeam Inc.
+0C7718     (base 16)		AltoBeam Inc.
+				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
+				Beijing  Beijing  100083
+				CN
+
+00-37-CC   (hex)		AltoBeam Inc.
+0037CC     (base 16)		AltoBeam Inc.
+				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
+				Beijing  Beijing  100083
+				CN
+
+DC-47-C8   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+DC47C8     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
+
+DC-E5-80   (hex)		Juniper Networks
+DCE580     (base 16)		Juniper Networks
+				1133 Innovation Way
+				Sunnyvale  CA  94089
+				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -146323,6 +146359,24 @@ A436FE     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				425 N. Martingale Rd.
 				Schaumburg  IL  60193
 				US
+
+B4-71-7E   (hex)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+B4717E     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+				No.555 Qianmo Road 
+				Hangzhou  Zhejiang  310052
+				CN
+
+64-12-AA   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+6412AA     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
+
+38-B1-B6   (hex)		Shanghai Yuxun Network Technology Co., Ltd.
+38B1B6     (base 16)		Shanghai Yuxun Network Technology Co., Ltd.
+				Room 510, 5F, Building 7, No.200 Tianlin Rd, Xuhui District, Shanghai, CHINA
+				Shanghai    200233
+				CN
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -195491,18 +195545,6 @@ D040C1     (base 16)		Mellanox Technologies, Inc.
 				 Irvine  CA  92618
 				US
 
-48-0C-B8   (hex)		Phyn LLC
-480CB8     (base 16)		Phyn LLC
-				21250 Hawthorne Boulevard Suite 500
-				Torrance  CA  90501
-				US
-
-88-9B-74   (hex)		zte corporation
-889B74     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen   guangdong  518057
-				CN
-
 18-F0-D9   (hex)		MITSUMI ELECTRIC CO.,LTD.
 18F0D9     (base 16)		MITSUMI ELECTRIC CO.,LTD.
 				2-11-2, Tsurumaki
@@ -195521,10 +195563,10 @@ BC89B6     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
-50-A7-5B   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-50A75B     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
+88-9B-74   (hex)		zte corporation
+889B74     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
 				CN
 
 80-FD-EB   (hex)		Shanghai Freedom-chips Microelectronics Co.,Ltd
@@ -195532,6 +195574,42 @@ BC89B6     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Room 501, F5, Building 3, No.50 Maoyuan Rd, Fengxian District
 				Shanghai  Shanghai  201400
 				CN
+
+50-A7-5B   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+50A75B     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+48-0C-B8   (hex)		Phyn LLC
+480CB8     (base 16)		Phyn LLC
+				21250 Hawthorne Boulevard Suite 500
+				Torrance  CA  90501
+				US
+
+2C-4F-8B   (hex)		GN A/S
+2C4F8B     (base 16)		GN A/S
+				Lautrupbjerg 7
+				Ballerup    2750
+				DK
+
+4C-58-03   (hex)		NXP Semiconductors Taiwan Ltd.
+4C5803     (base 16)		NXP Semiconductors Taiwan Ltd.
+				No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan
+				Nanzi Dist.  Kaohsiung  811643
+				TW
+
+F8-71-6A   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+F8716A     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
+
+00-CD-E5   (hex)		Juniper Networks
+00CDE5     (base 16)		Juniper Networks
+				1133 Innovation Way
+				Sunnyvale  CA  94089
+				US
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
@@ -244219,3 +244297,9 @@ B4279B     (base 16)		Beijing Xiaomi Electronics Co.,Ltd
 				Xiaomi Campus No. 33 Xi erqi Middle RoadHaidian District
 				Beijing  Beijing  100085
 				CN
+
+34-40-86   (hex)		Silicon Laboratories
+344086     (base 16)		Silicon Laboratories
+				 400 West Cesar Chavez
+				Austin  TX  78701
+				US
