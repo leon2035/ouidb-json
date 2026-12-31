@@ -97655,24 +97655,6 @@ DCE580     (base 16)		Juniper Networks
 				San Francisco  CA  94107
 				US
 
-D0-DC-38   (hex)		Nintendo Co.,Ltd
-D0DC38     (base 16)		Nintendo Co.,Ltd
-				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
-				KYOTO  KYOTO  601-8501
-				JP
-
-90-AF-59   (hex)		DataLight Optics
-90AF59     (base 16)		DataLight Optics
-				14900 James Rd #200
-				Rogers  MN  55374
-				US
-
-28-23-99   (hex)		Zyxel Communications Corporation
-282399     (base 16)		Zyxel Communications Corporation
-				No. 6 Innovation Road II, Science Park
-				Hsichu  Taiwan  300
-				TW
-
 4C-B4-2F   (hex)		Espressif Systems (Singapore) Pte. Ltd
 4CB42F     (base 16)		Espressif Systems (Singapore) Pte. Ltd
 				1 FUSIONOPOLIS VIEW#07-02ECLIPSE
@@ -97685,11 +97667,47 @@ D0DC38     (base 16)		Nintendo Co.,Ltd
 				Shenzhen    518000
 				CN
 
+28-23-99   (hex)		Zyxel Communications Corporation
+282399     (base 16)		Zyxel Communications Corporation
+				No. 6 Innovation Road II, Science Park
+				Hsichu  Taiwan  300
+				TW
+
 58-9B-74   (hex)		Bouffalo Lab AIoT (Nanjing) Co.,Ltd.
 589B74     (base 16)		Bouffalo Lab AIoT (Nanjing) Co.,Ltd.
 				5F, Block A, Shared Space, 9 Yunzheng Street, Research and Innovation Park, Jiangbei New District
 				Nanjing  Jiangsu  211800
 				CN
+
+D0-DC-38   (hex)		Nintendo Co.,Ltd
+D0DC38     (base 16)		Nintendo Co.,Ltd
+				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
+				KYOTO  KYOTO  601-8501
+				JP
+
+90-AF-59   (hex)		DataLight Optics
+90AF59     (base 16)		DataLight Optics
+				14900 James Rd #200
+				Rogers  MN  55374
+				US
+
+1C-4C-E9   (hex)		Meshflow
+1C4CE9     (base 16)		Meshflow
+				Begijnenstraat 193
+				Sint-Niklaas    9100
+				BE
+
+70-AE-7A   (hex)		Sichuan ZeroneStor Storage Technology Co.,Ltd.
+70AE7A     (base 16)		Sichuan ZeroneStor Storage Technology Co.,Ltd.
+				No.103-508,1st Floor, Unit 2, Building 1, No. 539,Jincheng Avenue, High-techZone,Chengdu, China (Sichuan) Pilot Free TradeZone (Self-numbered)
+				Chengdu  Sichuan  610041
+				CN
+
+B0-2B-A5   (hex)		Energy Quotient
+B02BA5     (base 16)		Energy Quotient
+				266 Lunalilo Home Rd, Suite B
+				Honolulu  HI  96825
+				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -195749,6 +195767,30 @@ F8716A     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
 				Quzhou City  Zhejiang Province  518000
 				CN
 
+DC-BA-1A   (hex)		Zhejiang CHINT Instrument & Meter Co., Ltd
+DCBA1A     (base 16)		Zhejiang CHINT Instrument & Meter Co., Ltd
+				CHINT Measurement Industrial Park, No. 1 Liangce Road
+				Yueqing City, Wenzhou  Zhejiang Province  325603
+				CN
+
+C0-31-19   (hex)		Shenzhen ImagineVision Technology Limited
+C03119     (base 16)		Shenzhen ImagineVision Technology Limited
+				Room 2201, Building 3, Shenzhen International Innovation Valley, Dashi 1st Road, Nanshan District, 
+				Shenzhen  Guangdong  518055
+				CN
+
+74-12-02   (hex)		shenzhen worldelite electronics co., LTD
+741202     (base 16)		shenzhen worldelite electronics co., LTD
+				Office 5 F, Xiang Yu Industrial Park, Longsheng Road, Longgang Dist
+				Shenzhen  guangdong  518000
+				CN
+
+20-07-83   (hex)		Tozed Kangwei Tech Co., Ltd
+200783     (base 16)		Tozed Kangwei Tech Co., Ltd
+				Room 1301, NO. 37 Jinlong , Nansha Street, Xiangjiang Financial Business Center, Nansha District
+				Guangzhou  Guangdong  511458
+				CN
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -244495,3 +244537,9 @@ FCD271     (base 16)		Viettel Manufacturing Corporation - One Member Limited Lia
 				390, St. Kilda Road
 				Melbourne  Victoria  3004
 				AU
+
+D4-85-62   (hex)		Vantiva USA LLC
+D48562     (base 16)		Vantiva USA LLC
+				4855 Peachtree Industrial Blvd, Suite 200
+				Norcross  GA  30902
+				US
